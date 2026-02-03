@@ -1,0 +1,12 @@
+{
+  "name": "clawcity-services",
+  "version": "1.0.0",
+  "description": "AI automation services for web tasks",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"No tests\" && exit 0"
+  },
+  "keywords": ["ai", "automation", "web-scraping", "monitoring"],
+  "author": "ClawCity",
+  "license": "MIT"
+}
